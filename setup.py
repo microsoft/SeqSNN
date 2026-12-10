@@ -75,7 +75,7 @@ def setup():
             "tensorboard",
             "numba",
             "numpy",
-            "scikit_learn==1.3",
+            "scikit_learn==1.5.0",
             "pandas==2.1",
             "snntorch",
             "spikingjelly",
